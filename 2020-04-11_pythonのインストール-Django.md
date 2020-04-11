@@ -76,3 +76,4 @@ Ensure your server is listening on port 8000 and try again.
 $ gsudo vi /etc/ssh/sshd_config
 ```
 
+port 番号を 22 から変えたら、 cloud shell から接続できなくなって、Clientから gcloud を使った接続が必要になった。
