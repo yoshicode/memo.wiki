@@ -14,3 +14,9 @@ https://pip.pypa.io/en/stable/installing/
 https://docs.djangoproject.com/ja/3.0/topics/install/  
 
 `python3 -m pip install Django`
+
+インストール完了  
+```
+$ python3 -m django --version
+3.0.5
+```
