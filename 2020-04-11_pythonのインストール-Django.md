@@ -1,4 +1,4 @@
-#Django のダウンロード
+# Django のダウンロード
 ## python のダウンロード
 このサイトを見ながら、GCP の instance に python をダウンロードした。  
 https://www.python.jp/install/ubuntu/index.html
